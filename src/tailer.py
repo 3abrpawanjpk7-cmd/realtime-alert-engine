@@ -1,0 +1,1 @@
+line =line.lstrip("\ufeff").strip()
